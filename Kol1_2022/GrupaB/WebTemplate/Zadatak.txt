@@ -1,8 +1,0 @@
-Napisati Web API aplikaciju koja omogucava pamcenje i izmenu informacija o potrosacima elektricne energije i elektrodistribucijama kojima potrosac pripada. Svaka elektrodistribucija ima svoj naziv, grad, email adresu i broj radnika.
-Potrosaci mogu da pripadaju razlicitim distributivnim podrucjima, a na svakom od njih imaju informacije o korisnickom broju, datumu potpisivanja ugovora i broju brojila koji na tom podrucju koriste. Pored ovih informacija, nezavisno od podrucja kojem pripadaju, za sve potrosace je potrebno uneti ime, prezime, godinu i mesto rodjenja.
-Kreirati model neophodan za rad opisane aplikacije, migracije i praznu bazu podataka. U kontroleru napisati metode za:
-1. Dodavanje elektrodistribucije u bazu podataka
-2. Dodavanje osnovnih informacija o potrosacu u bazu podataka
-3. Dodavanje informacija o potrosacu na distributivnom podrucju
-4. Pronalazenje potrosaca na osnovu broja brojila
-5. Pronalazenje svih potrosaca koji su potpisali ugovor u periodu izmedju dva zadata datuma na jednom distributivnom podrucju
