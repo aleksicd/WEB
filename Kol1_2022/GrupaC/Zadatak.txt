@@ -1,0 +1,8 @@
+Napisati Web API aplikaciju koja omogucava pamcenje i izmenu informacija o bolnicama i lekarima koji u njima rade. Svaka bolnica ima naziv, lokaciju, broj odeljenja, broj osoblja i broj telefona.
+Lekari mogu da rade u vise od jedne bolnice, a u svakoj od njih imaju identifikacioni broj, datum potpisivanja ugovora i specijalnost koju u njoj obavljaju. Osim ovih informacija, za svakog lekara je potrebno upamtiti ime, prezime, datum rodjenja, datum diplomiranja i datm dobijanja licence (moguce je da lekar nema licencu).
+Kreirati model neophodan za rad opisane aplikacije, migracije i praznu bazu podataka. U kontroleru napisati metode za:
+1. Dodavanje bolnice u bazu podataka
+2. Dodavanje lekara u bazu podataka
+3. Dodeljivanje lekara bolnici, sa svim neophodnim podacima
+4. Pronalazenje informacija o svim lekarima koji rade u odredjenoj bolnici, sa informacijma o specijalnosti koju obavljaju
+5. Proveru da li bolnica ima zaposlenih lekara koji nemaju validnu licencu
