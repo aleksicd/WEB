@@ -1,0 +1,7 @@
+Napisati Web API za aplikaciju koja omogucava pracenje iznajmljivanja knjiga u bibliotekama. Za svaku knjigu je potrebno upamtiti njen naslov, ime autora, godinu izdavanja, naziv izdavaca i njen broj u evidenciji biblioteke. Svaka biblioteka ima svoje ime, adresu, email adresu, podatke o knjigama koje ima na svojim policama i podatke o izdavanju knjiga.
+Kada biblioteka izda knjigu pravi se zapis o njenom izdavanju sa informacijom o datumu izdavanja dok se datum vracanja postavlja na vrednost 3000-01-01. Kada se knjiga vrati, zapis o njenom izdavanju se azurira tako da se datum vracana postavi na trenutni datum. Kreirati model neophodan za rad opisane aplikacije, migracije i praznu bazu podataka. U kontroleru napisati metode za:
+1. Dodavanje knjige i biblioteke u bazu podataka (razlicite metode)
+2. Dodavanje podataka o izdavanju knjige
+3. Dodavanje podataka o vracanju izdate knjige
+4. Odredjivanje ukupnog broja trenutno izdatih knjiga u svim bibliotekama
+5. Pronalazenju najcitanijeg autora - autor cije knjige imaju najveci broj izdavanja
