@@ -1,0 +1,8 @@
+Napisati Web API za aplikaciju koja omogucava pamcenje i izmenu informacija o korisnicima pretplatnickih aplikacija i njihovim pretplatama. Svaki korisnik ima ime, prezime, JMBG (13 karaktera), email adresu i sifru korisnika (nije isto sto i ID).
+Potrebno je pamtiti informacije o aplikacijama za koje korisnici vrse pretplatu. Svaka aplikacija ima naziv, ime proizvodjaca, datum izdavanja i cenu mesecne pretplate. Ako neki korisnik zeli da izvrsi pretplatu za odredjenu aplikaciju, potrebno je zapamtiti kljuc njegove pretplate (tacno 15 karaktera), datum pretplate, broj meseci na koji se pretplacuje i na osnovu toga datum isteka pretplate.
+Kreirati model neophodan za rad opisane aplikacije, migracije i praznu bazu podataka. U kontroleru napisati metode za:
+1. Dodavanje korisnika i aplikacije u bazu podataka (razlicite metode)
+2. Vrsenje pretplate korisnika na neku aplikaciju
+3. Obnavljanje postojece pretplate korisnika za neku aplikaciju, uz izmenu datuma pocetka i meseci vazenja
+4. Pronalazenje broja korisnika kojima je istekla pretplata
+5. Racunanje ukupne zarade pretplatnickog servisa za sve korisnike, koja zavisi od trajanja njihovih pretplata i cene pretplate za te aplikacije

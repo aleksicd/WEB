@@ -1,0 +1,8 @@
+Napisati Web API za aplikaciju koja omogucava pracenje stanja materijala na stovaristu. Svako stovariste ima svoje ime, adresu, broj telefona i podatke o isporucenim materijalima sa datumima isporuke i korisnicima. Svaki materijal ima svoju sifru, naziv, cenu i naziv proizvodjaca.
+Pri dodavanju materijala na stovariste potrebno je upisati datum kada je materijal dostavljen kao i kolicinu materijala koja je dostavljena. Kada se proda neki od materijala sa stovarista potrebno je smanjiti njegovu kolicinu na stanju. Svaka dostava materijala na stovariste je novi zapis o tome. Prodaja materijala se vrsi tako da se uvek bira materijal koji je najduze na stovaristu (ne kombinovati materijale iz razlicitih dostava).
+Kreirati model neophodan za rad opisane aplikacije, migracije i praznu bazu podataka. U kontroleru napisati metode za:
+1. Dodavanje stovarista i materijala u bazu podataka (razlicite metode)
+2. Dodavanje podataka o prijemu materijala na stovariste
+3. Odredjivanje ukupne kolicine materijala na stovaristu (kolicine za sve materijale se upisuju u istim mernim jedinicama)
+4. Prodaju odredjene kolicine materijala iz odredjenog stovarista
+5. Pronalazenju materijala, iz svih stovarista, koga trenutno ima najvise na stovaristu (naziv stovarista proslediti kao parametar)

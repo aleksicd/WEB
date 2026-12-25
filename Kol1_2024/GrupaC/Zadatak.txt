@@ -1,0 +1,8 @@
+Napisati Web API za aplikaciju koja omogucava pamcenje i izmenu informacija o rezervoarima u akvarijumu. Svaki rezervoar ima jedinstvenu sifru od 6 karaktera, zapreminu, temperaturu, datum poslednjeg ciscenja i frekvenciju ciscenja izrazenu u danima, kao i kapacitet (broj riba koji sme da se cuva u njemu).
+Potrebno je pamtiti i informacije o vrstama riba koje se cuvaju u akvarijumu. Riba ima naziv vrste i masu, a pored ovih informacija pamte se i njene godine starosti. Pri dodavanju riba u rezervoar treba voditi racuna o njegovom kapacitetu i trenutnom sadrzaju - ne smeju se dodati ribe koje mogu da pojedu drugu ribu ako je njena masa 10 puta veca od mase druge ribe. Uz informacije o dodavanju pamti se i datum dodavanja, kao i broj jedinke te vrste u rezervoaru.
+Kreirati model neophodan za rad opisane aplikacije, migracije i praznu bazu podataka. U kontroleru napisati metode za:
+1. Dodavanje rezervoara i ribe u bazu podataka (razlicite metode)
+2. Dodavanje ribe u neki rezervoar
+3. Azuriranje postojecih jedinki u neki akvarijum, uz izmenu datuma dodavanja
+4. Pronalazenje svih rezervoara koje treba ocistiti
+5. Pronalazenje ukupne mase riba u zadatom rezervoaru
